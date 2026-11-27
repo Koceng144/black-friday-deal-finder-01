@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Sale — Black Friday Deal Finder</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked 27 Nov 2026, with an honest verdict on each one.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday / Cyber Monday / 2026</p>
+    <h1>MIDNIGHT <span class="sale-tag">SALE</span></h1>
+    <p class="tagline">Real deals, checked by hand — and an honest verdict on whether each one is really a deal.</p>
+    <div class="facts">
+      <span><b id="stat-deals">26</b> deals checked</span>
+      <span>Deepest cut <b>&minus;64%</b></span>
+      <span>Prices checked <b>27 Nov 2026, 18:25&ndash;18:30 UTC</b></span>
+    </div>
+    <div class="stores"><span class="stores-label">Stores</span>
+      <span class="store-pill">Amazon</span>
+      <span class="store-pill">Best Buy</span>
+      <span class="store-pill">Walmart</span>
+      <span class="store-pill">Adidas</span>
+      <span class="store-pill">Dick&rsquo;s</span>
+    </div>
+  </div>
+</header>
+
+<p class="ticker"><span class="ticker-label">TOP CUTS</span><span>&minus;64% LEGO Botanicals Mini Orchid <i>&#9733;</i> &minus;57% Fire TV Stick 4K Plus <i>&#9733;</i> &minus;55% Dyson V9 <i>&#9733;</i> &minus;53% Shark AI Ultra Robot Vacuum</span></p>
+
+<div class="filterbar" id="filterbar">
+  <input id="search" type="search" placeholder="Search a product, store or category&hellip;" aria-label="Search deals" autocomplete="off">
+  <div class="chips" id="chips" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store" aria-label="Store"></select>
+    </label>
+    <label>Min. discount
+      <select id="min-discount" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="30">30%+ off</option>
+        <option value="40">40%+ off</option>
+        <option value="50">50%+ off</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort" aria-label="Sort by">
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Biggest saving ($)</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </label>
+  </div>
+</div>
+
+<main>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <p><strong>How the verdicts work.</strong> TRUE LOW means 50%+ off or evidence of a lowest-ever price. STRONG means 30–49% off. ROUTINE means under 30% — a real cut, just not a deep one. Every price was read at the named store or in a deals roundup that names the store on 27 Nov 2026; each card says where and when.</p>
+  <p>Sale prices move fast. The store link is the final word — if the price there differs from the card, the store wins.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
